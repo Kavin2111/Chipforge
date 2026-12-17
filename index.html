@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Understand how a chip is designed, verified, manufactured and tested. A visual VLSI learning and semiconductor careers guide.">
+<title>SiliconPath — From Idea to Silicon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="brand-mark">S</span><span>SILICON<span class="muted">PATH</span></span></a>
+  <nav id="nav"><a href="#journey">The journey</a><a href="#stages">19 stages</a><a href="#careers">Careers</a><a href="#glossary">Glossary</a><a href="#monetize">Learn with us</a></nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+  <a class="nav-cta" href="#careers">Explore careers <span>↗</span></a>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-grid"></div><div class="hero-copy">
+    <div class="eyebrow"><i></i> A VISUAL FIELD GUIDE TO SEMICONDUCTORS</div>
+    <h1>From an idea.<br>To <span class="gradient-text">silicon.</span></h1>
+    <p class="hero-lede">A chip is not built in one step. It moves through architecture, logic, verification, physical design, manufacturing and validation. Follow the journey — and discover the people behind every stage.</p>
+    <div class="hero-actions"><a class="button primary" href="#journey">Start the journey <span>↓</span></a><a class="button ghost" href="#careers">Find your career path <span>↗</span></a></div>
+    <div class="hero-stats"><div><strong>19</strong><span>CORE STAGES</span></div><div><strong>3</strong><span>BIG PHASES</span></div><div><strong>10+</strong><span>CAREER DOMAINS</span></div></div>
+  </div>
+  <div class="hero-art" aria-label="Abstract animated silicon chip illustration">
+    <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="chip">
+      <div class="chip-core"><span>Si</span><small>SYSTEM ON CHIP</small></div>
+      <div class="chip-lines"></div>
+    </div><div class="float-tag tag-a">RTL → GATES</div><div class="float-tag tag-b">GDSII</div><div class="float-tag tag-c">WAFER / 300 mm</div>
+    <div class="spark s1"></div><div class="spark s2"></div><div class="spark s3"></div>
+  </div>
+  <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><div class="scroll-line"></div><span>01 / 06</span></div>
+</section>
+
+<section class="section intro" id="journey">
+ <div class="section-kicker">01 — THE BIG PICTURE</div><div class="section-heading"><div><h2>One chip.<br><span class="muted">A whole ecosystem.</span></h2></div><p>Think of a chip like a city. Architects plan the city, designers create the buildings, verification teams check the plans, physical-design teams connect everything, and the foundry turns the blueprint into a real object.</p></div>
+ <div class="flow-map">
+   <div class="flow-node purple"><span>01</span><b>FRONT-END</b><small>Design & prove the logic</small><em>Specification → RTL → Netlist</em></div><div class="flow-arrow">→</div>
+   <div class="flow-node orange"><span>02</span><b>BACK-END</b><small>Turn logic into geometry</small><em>Floorplan → Route → GDSII</em></div><div class="flow-arrow">→</div>
+   <div class="flow-node green"><span>03</span><b>SILICON</b><small>Make & test the chip</small><em>Fab → Package → Validate</em></div>
+ </div>
+ <div class="analogy"><div class="analogy-icon">✳</div><div><b>The simplest way to remember it</b><p>Front-end decides <strong>what the chip does</strong>. Back-end decides <strong>how the design physically fits and connects</strong>. Silicon teams make it real and prove it works in hardware.</p></div></div>
+</section>
+
+<section class="section dark-section" id="stages">
+ <div class="section-kicker">02 — THE END-TO-END FLOW</div><div class="section-heading"><div><h2>19 stages.<br><span class="muted-light">One working chip.</span></h2></div><p>Select any stage to see what happens, why it matters, what goes in, what comes out, and which engineers typically work there.</p></div>
+ <div class="stage-layout">
+  <div class="stage-rail" id="stageRail" aria-label="VLSI stages"></div>
+  <article class="stage-detail" id="stageDetail" aria-live="polite"></article>
+ </div>
+ <div class="flow-footnote">The flow is iterative in real projects: teams exchange feedback, fix issues and revisit earlier steps. This is a learning map, not a rigid one-way checklist.</div>
+</section>
+
+<section class="section" id="careers">
+ <div class="section-kicker">03 — CAREER MAP</div><div class="section-heading"><div><h2>Where could<br><span class="muted">you fit in?</span></h2></div><p>Different roles own different problems. Use this map to connect job titles with the stage, core concepts and tools they commonly touch.</p></div>
+ <div class="career-controls"><div class="filter-tabs" id="careerFilters"><button class="active" data-filter="all">All domains</button><button data-filter="front">Front-end</button><button data-filter="back">Back-end</button><button data-filter="silicon">Silicon</button></div><input id="careerSearch" type="search" placeholder="Search role, skill or tool…" aria-label="Search careers"></div>
+ <div class="career-grid" id="careerGrid"></div>
+ <div class="career-note"><span>↗</span><p><b>Recruiter lens:</b> job titles vary by company. Always validate the actual scope, design ownership, tools, node, block-level vs SoC-level work, and required experience with the hiring manager.</p></div>
+</section>
+
+<section class="section glossary-section" id="glossary">
+ <div class="section-kicker">04 — TRANSLATE THE JARGON</div><div class="section-heading"><div><h2>Chip language,<br><span class="muted">made human.</span></h2></div><p>A quick-reference glossary for students, career switchers and recruiters. Search a term to see a plain-English explanation.</p></div>
+ <input class="glossary-search" id="glossarySearch" type="search" placeholder="Try: RTL, UVM, DFT, CTS, GDSII…">
+ <div class="glossary-grid" id="glossaryGrid"></div>
+</section>
+
+<section class="section learning" id="learn">
+ <div class="section-kicker">05 — CHECK YOUR UNDERSTANDING</div><div class="section-heading"><div><h2>Quick knowledge<br><span class="muted">check.</span></h2></div><p>Try a few questions to reinforce the flow. This is a lightweight self-check, not a certification or assessment.</p></div>
+ <div class="quiz-card" id="quizCard"></div>
+</section>
+
+<section class="section money-section" id="monetize">
+ <div class="section-kicker">06 — BUILD A LEARNING BUSINESS</div><div class="money-grid"><div><h2>Turn knowledge<br>into <span class="gradient-text">opportunity.</span></h2><p>Build trust first. Monetise useful, honest education — not job guarantees. Start with free resources, then introduce paid products when learners ask for deeper help.</p><a class="button primary" href="mailto:hello@siliconpath.example?subject=Career%20guidance%20enquiry">Enquire about guidance ↗</a></div>
+ <div class="revenue-list"><div><span>01</span><div><b>Paid career sessions</b><p>1:1 role clarity, resume feedback and interview preparation. Clearly state what is and isn't included.</p></div><strong>₹</strong></div><div><span>02</span><div><b>Structured beginner courses</b><p>Downloadable guides, recorded lessons, quizzes and cohort workshops.</p></div><strong>₹₹</strong></div><div><span>03</span><div><b>Recruiter / industry workshops</b><p>Semiconductor hiring literacy for students, colleges and early-career recruiters.</p></div><strong>₹₹₹</strong></div><div><span>04</span><div><b>Ethical sponsorships</b><p>Relevant tools, training providers and events — with clear sponsorship disclosure.</p></div><strong>₹₹</strong></div></div></div>
+ <div class="disclaimer">Educational content only. It is not engineering certification, placement assurance or a substitute for hands-on training. Tool names are examples; availability and workflows differ by company and technology.</div>
+</section>
+</main>
+<footer><a class="brand" href="#home"><span class="brand-mark">S</span><span>SILICON<span class="muted">PATH</span></span></a><p>Understand the flow. Discover the roles. Build your path.</p><span>© <span id="year"></span> SiliconPath · Independent learning project</span></footer>
+<script src="script.js"></script>
+</body></html>
